@@ -138,14 +138,26 @@ h1{font-size:clamp(36px,10.6vw,60px)}
 .acciones .boton{flex:1 1 auto}
 .acciones .boton:not(.linea){background:#fff;color:var(--tinta)}
 
-/* Números: contador sobre el Administrador de Meta desenfocado */
-.numeros{overflow:hidden;isolation:isolate;padding-block:96px}
-.panel{position:absolute;z-index:-2;inset:-6% -12%;width:124%;max-width:none;height:112%;object-fit:cover;object-position:0 0;transform:perspective(1500px) rotateX(14deg) rotateZ(-4deg) scale(1.06)}
-.numeros::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(var(--tinta),#2A2730a6 22%,#2A273080 50%,#2A2730a6 80%,var(--tinta))}
-.numeros dl{display:grid;gap:12px;margin-top:36px}
-.numeros dl div{padding:22px 24px 24px;border-radius:24px;background:#2A273099;box-shadow:inset 0 0 0 1px #ffffff40}
-.numeros dt{font-size:clamp(56px,17.5vw,84px);font-weight:500;letter-spacing:-.055em;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
-.numeros dd{margin-top:10px;font-size:16px;line-height:1.4;color:#ffffffd9}
+/* Números: uno por vez, a pantalla completa, sobre el Administrador de Meta desenfocado */
+.numeros{padding:0;background:var(--tinta)}
+.escena{position:relative;isolation:isolate;overflow:hidden;padding:88px var(--lado) 64px;border-radius:28px 28px 0 0;background:#e9eef6}
+.panel{position:absolute;z-index:-2;inset:-4% -10%;width:120%;max-width:none;height:108%;object-fit:cover;object-position:0 0;filter:saturate(1.7);transform:perspective(1500px) rotateX(12deg) rotateZ(-4deg) scale(1.06)}
+.escena::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#ffffffe0 35%,#ffffff8c)}
+.numeros dl{display:grid;gap:34px;margin-top:40px}
+.numeros dt{font-size:clamp(64px,23vw,340px);font-weight:600;letter-spacing:-.06em;line-height:.9;white-space:nowrap;font-variant-numeric:tabular-nums}
+.numeros dd{margin-top:12px;font-size:clamp(18px,2vw,30px);font-weight:500;letter-spacing:-.02em;line-height:1.3}
+.marcas{display:none}
+@media(min-height:620px),(min-width:900px) and (min-height:520px){
+  .zoom .numeros{height:380svh}
+  .zoom .escena{position:sticky;top:0;height:100svh}
+  .zoom .numeros dl{position:absolute;inset:0;margin:0}
+  .zoom .numeros dl div{position:absolute;left:var(--lado);right:var(--lado);top:52%;transform:translateY(calc(-50% + 22svh));opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .4s}
+  .zoom .numeros dl .paso{transform:translateY(calc(-50% - 22svh))}
+  .zoom .numeros dl .activo{transform:translateY(-50%);opacity:1}
+  .zoom .marcas{position:absolute;left:var(--lado);right:100px;bottom:42px;display:flex;gap:8px;max-width:420px}
+  .marcas i{flex:1;height:3px;border-radius:3px;background:#2A273033}
+  .marcas i.lleno{background:var(--tinta)}
+}
 
 /* Servicios: las tarjetas pasan por encima del título */
 .servicios{padding-block:0 72px}
@@ -197,9 +209,9 @@ h1{font-size:clamp(36px,10.6vw,60px)}
 .sobre p:last-child{font-size:20px;font-weight:500;letter-spacing:-.025em;line-height:1.35;margin-top:26px}
 
 /* Agencias */
-.agencias{padding-block:44px 88px!important}
-.curva{display:block;width:100%;height:clamp(28px,5vw,80px);background:#e3e3e3;fill:var(--tinta);margin-bottom:-1px}
-.agencias p{margin:22px 0 26px;max-width:32em;color:#ffffffd0}
+.agencias{padding-block:44px 88px!important;background:#F0653F}
+.curva{display:block;width:100%;height:clamp(28px,5vw,80px);background:#e3e3e3;fill:#F0653F;margin-bottom:-1px}
+.agencias p{margin:22px 0 26px;max-width:32em}
 
 /* Preguntas */
 .lista{margin-top:36px;border-top:1px solid var(--linea)}
@@ -246,13 +258,9 @@ footer p{font-size:15px;max-width:32em;margin-bottom:40px;color:#ffffffb8}
   .acciones{max-width:34vw}
   .acciones .boton{flex:none}
   .acciones .boton:not(.linea){background:var(--tinta);color:#fff}
-  .numeros{min-height:100svh;display:flex;flex-direction:column;justify-content:center}
-  .numeros dl{grid-template-columns:repeat(6,1fr);gap:16px;margin-top:52px}
-  .numeros dl div{grid-column:span 2;padding:clamp(22px,2.3vw,34px)}
-  .numeros dl div:nth-child(-n+2){grid-column:span 3}
-  .numeros dt{font-size:clamp(50px,6.2vw,112px)}
-  .numeros dl div:nth-child(-n+2) dt{font-size:clamp(92px,10vw,176px)}
-  .numeros dd{font-size:18px;margin-top:14px}
+  .escena{padding-top:104px}
+  .escena::before{background:radial-gradient(75% 60% at 32% 55%,#ffffffd9,#ffffff4d 75%,#ffffff33)}
+  .numeros dt{font-size:clamp(150px,21vw,400px)}
   .servicios{padding-bottom:120px}
   .tarjetas li{display:grid;grid-template-columns:1fr 1.35fr;align-items:end;gap:32px;padding:34px}
   .tarjetas h3{font-size:34px;align-self:start}
@@ -326,7 +334,8 @@ footer p{font-size:15px;max-width:32em;margin-bottom:40px;color:#ffffffb8}
 </section>
 <div class="espacio"></div>
 
-<section class="tinta numeros">
+<section class="numeros">
+  <div class="escena">
   <img class="panel" src="assets/panel-meta.webp" width="1120" height="496" loading="lazy" decoding="async" alt="">
   <h2>Nuestro 2026 en números</h2>
   <dl>
@@ -336,6 +345,8 @@ footer p{font-size:15px;max-width:32em;margin-bottom:40px;color:#ffffffb8}
     <div><dt>+4.800</dt><dd>contactos e inscripciones generados</dd></div>
     <div><dt>+8 años</dt><dd>de experiencia en Meta Ads, y +5 en Google Ads</dd></div>
   </dl>
+  <div class="marcas" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
 </section>
 
 <section class="servicios" id="servicios">
@@ -388,7 +399,7 @@ footer p{font-size:15px;max-width:32em;margin-bottom:40px;color:#ffffffb8}
 </section>
 
 <svg class="curva" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10Q50 -9 100 10Z"/></svg>
-<section class="tinta agencias" id="agencias">
+<section class="agencias" id="agencias">
   <h2>¿Tenés una agencia y necesitás sumar pauta?</h2>
   <div>
     <p>También trabajamos con agencias de marketing, diseño y comunicación que quieren ofrecer Meta Ads y Google Ads a sus clientes. Nos ocupamos de la estrategia, la gestión y los informes.</p>
@@ -516,6 +527,7 @@ footer p{font-size:15px;max-width:32em;margin-bottom:40px;color:#ffffffb8}
     if (quieto) return;
     var alto = innerHeight, f = frase.getBoundingClientRect(), p = pasos.getBoundingClientRect();
     acercar(alto);
+    turnar(alto);
     var luz = tope((alto * .82 - f.top) / (f.height + alto * .22)) * palabras.length;
     palabras.forEach(function (s, i) { s.style.opacity = i < luz ? 1 : .22; });
     var ancho = innerWidth >= 900;
@@ -555,24 +567,33 @@ footer p{font-size:15px;max-width:32em;margin-bottom:40px;color:#ffffffb8}
   }
 
   /* Los números cuentan desde cero cuando aparecen */
+  function contarUno(el) {
+    if (el.dataset.final) return;
+    var final = el.dataset.final = el.textContent, m = final.match(/^(\D*)([\d.]+)(.*)$/), n = +m[2].replace(/\./g, ''), t0;
+    requestAnimationFrame(function paso(t) {
+      t0 = t0 || t;
+      var k = tope((t - t0) / 1300), v = Math.round(n * (1 - Math.pow(1 - k, 4)));
+      el.textContent = k < 1 ? m[1] + String(v).replace(/\B(?=(\d{3})+$)/g, '.') + m[3] : final;
+      if (k < 1) requestAnimationFrame(paso);
+    });
+  }
   function contar() {
     var ver = new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        ver.unobserve(e.target);
-        var el = e.target, final = el.dataset.final, m = final.match(/^(\D*)([\d.]+)(.*)$/), n = +m[2].replace(/\./g, ''), t0;
-        requestAnimationFrame(function paso(t) {
-          t0 = t0 || t;
-          var k = tope((t - t0) / 1900), v = Math.round(n * (1 - Math.pow(1 - k, 4)));
-          el.textContent = k < 1 ? m[1] + String(v).replace(/\B(?=(\d{3})+$)/g, '.') + m[3] : final;
-          if (k < 1) requestAnimationFrame(paso);
-        });
-      });
+      es.forEach(function (e) { if (e.isIntersecting && !fija.matches) contarUno(e.target); });
     }, { threshold: .4 });
-    document.querySelectorAll('.numeros dt').forEach(function (el) {
-      el.dataset.final = el.textContent;
-      ver.observe(el);
+    document.querySelectorAll('.numeros dt').forEach(function (el) { ver.observe(el); });
+  }
+  /* Un número por vez, según cuánto se bajó */
+  var datos = document.querySelectorAll('.numeros dl div'), marcas = document.querySelectorAll('.marcas i');
+  function turnar(alto) {
+    if (!fija.matches) return;
+    var c = numeros.getBoundingClientRect(), cual = Math.floor(tope(-c.top / (c.height - alto)) * datos.length * .999);
+    datos.forEach(function (d, i) {
+      d.classList.toggle('activo', i === cual);
+      d.classList.toggle('paso', i < cual);
+      marcas[i].classList.toggle('lleno', i <= cual);
     });
+    if (c.top < alto * .5 && c.bottom > 0) contarUno(datos[cual].querySelector('dt'));
   }
 
   /* Anillo de rubros en perspectiva: el frente se ve pleno y la vuelta de atrás, tenue y espejada */
@@ -582,39 +603,25 @@ footer p{font-size:15px;max-width:32em;margin-bottom:40px;color:#ffffffb8}
     if (!g || !document.fonts) return;
     lienzo.setAttribute('aria-hidden', 'true');
     var letra = function (i, f) { return i % 2 ? 'italic 400 ' + f * 1.14 + 'px "Instrument Serif"' : '600 ' + f + 'px "Inter Tight"'; };
-    var tiras = [], ancho = 0, R, b, d, H, f, giro = 0, visible = false, antes = 0, scrollAntes = 0;
+    var tira, ancho = 0, largo, R, b, d, H, f, giro = 0, visible = false, antes = 0, scrollAntes = 0;
     function armar() {
       if (innerWidth === ancho) return;
       ancho = innerWidth;
       d = Math.min(2, devicePixelRatio || 1);
-      var vueltas = ancho < 700 ? 3 : 2;
-      R = Math.min(ancho * (ancho < 700 ? .46 : .4), 600);
-      b = R * .13;
-      /* Reparte los rubros para que los anillos queden parejos */
-      var grupos = [], largos = [];
-      for (var i = 0; i < vueltas; i++) { grupos.push([]); largos.push(0); }
-      nombres.slice().sort(function (a, c) { return c.length - a.length; }).forEach(function (s) {
-        var k = largos.indexOf(Math.min.apply(null, largos));
-        grupos[k].push(s); largos[k] += s.length + 2;
+      var chico = ancho < 700;
+      R = Math.min(ancho * (chico ? .45 : .36), 540);
+      b = R * (chico ? .16 : .13);
+      f = chico ? 20 : Math.max(26, Math.min(34, ancho * .022));
+      var hueco = f * 1.5, w = nombres.map(function (t, i) { g.font = letra(i, f); return g.measureText(t).width; });
+      largo = w.reduce(function (a, v) { return a + v + hueco; }, 0);
+      tira = ['#fff', '#7C7A82'].map(function (color) {
+        var c = document.createElement('canvas'), x = c.getContext('2d'), pos = hueco / 2;
+        c.width = Math.ceil(largo * d); c.height = Math.ceil(f * 1.6 * d);
+        x.scale(d, d); x.fillStyle = color; x.textBaseline = 'middle';
+        nombres.forEach(function (s, i) { x.font = letra(i, f); x.fillText(s, pos, f * .8); pos += w[i] + hueco; });
+        return c;
       });
-      var vuelta = 2 * Math.PI * R;
-      tiras = grupos.map(function (lista, n) {
-        var medir = function (f) { return lista.map(function (t, i) { g.font = letra(i + n, f); return g.measureText(t).width; }); };
-        var suma = medir(100).reduce(function (a, c) { return a + c; }, 0);
-        return { lista: lista, n: n, medir: medir, f: vuelta / (suma / 100 + lista.length * .9) };
-      });
-      f = Math.min.apply(null, tiras.map(function (t) { return t.f; }));
-      tiras.forEach(function (t) {
-        var w = t.medir(f), hueco = (vuelta - w.reduce(function (a, v) { return a + v; }, 0)) / t.lista.length;
-        t.caras = ['#fff', '#6B6970'].map(function (color) {
-          var c = document.createElement('canvas'), x = c.getContext('2d'), pos = hueco / 2;
-          c.width = Math.ceil(vuelta * d); c.height = Math.ceil(f * 1.6 * d);
-          x.scale(d, d); x.fillStyle = color; x.textBaseline = 'middle';
-          t.lista.forEach(function (s, i) { x.font = letra(i + t.n, f); x.fillText(s, pos, f * .8); pos += w[i] + hueco; });
-          return c;
-        });
-      });
-      H = tiras.length * (b * 1.5 + f * 1.5) + b + R * .34;
+      H = b * 2 + f * 2 + R * .3;
       lienzo.width = ancho * d; lienzo.height = H * d; lienzo.style.height = H + 'px';
     }
     function dibujar(t) {
@@ -627,24 +634,21 @@ footer p{font-size:15px;max-width:32em;margin-bottom:40px;color:#ffffffb8}
       g.clearRect(0, 0, ancho, H);
       g.translate(ancho / 2, H / 2);
       g.rotate(.13);
-      var N = ancho < 700 ? 40 : 72, da = Math.PI / N, TAU = 2 * Math.PI;
-      tiras.forEach(function (s, n) {
-        var y0 = (n - (tiras.length - 1) / 2) * (b * 1.5 + f * 1.5), sentido = n % 2 ? -1 : 1, alto = f * 1.6;
-        [1, 0].forEach(function (atras) {
-          var c = s.caras[atras], L = c.width, su = L / (2 * N);
-          for (var i = 0; i < N; i++) {
-            /* Cada tramo es un paralelogramo entre dos ángulos del cilindro */
-            var a0 = (atras ? Math.PI / 2 : -Math.PI / 2) + i * da, a1 = a0 + da;
-            var x0 = Math.sin(a0) * R, x1 = Math.sin(a1) * R, p0 = Math.cos(a0), p1 = Math.cos(a1);
-            var e = 1 + (p0 + p1) / 2 * .13, u = (((a0 - sentido * giro) / TAU) % 1 + 1) % 1 * L;
-            g.save();
-            g.transform((x1 - x0) / su, (p1 - p0) * b / su, 0, e * alto / c.height, x0, y0 + p0 * b - alto * e / 2);
-            var primera = Math.min(su, L - u);
-            g.drawImage(c, u, 0, primera, c.height, 0, 0, primera + .6, c.height);
-            if (primera < su) g.drawImage(c, 0, 0, su - primera, c.height, primera, 0, su - primera + .6, c.height);
-            g.restore();
-          }
-        });
+      var N = 72, da = Math.PI / N, alto = f * 1.6, L = tira[0].width, su = da * R * d;
+      [1, 0].forEach(function (atras) {
+        var c = tira[atras];
+        for (var i = 0; i < N; i++) {
+          /* Cada tramo es un paralelogramo entre dos ángulos. La unión de la cinta queda escondida en el borde izquierdo */
+          var a0 = (atras ? Math.PI / 2 : -Math.PI / 2) + i * da, a1 = a0 + da;
+          var x0 = Math.sin(a0) * R, x1 = Math.sin(a1) * R, p0 = Math.cos(a0), p1 = Math.cos(a1);
+          var e = 1 + (p0 + p1) / 2 * .16, u = (((a0 + Math.PI / 2 + giro) * R * d) % L + L) % L;
+          g.save();
+          g.transform((x1 - x0) / su, (p1 - p0) * b / su, 0, e * alto / c.height, x0, p0 * b - alto * e / 2);
+          var primera = Math.min(su, L - u);
+          g.drawImage(c, u, 0, primera, c.height, 0, 0, primera + .6, c.height);
+          if (primera < su) g.drawImage(c, 0, 0, su - primera, c.height, primera, 0, su - primera + .6, c.height);
+          g.restore();
+        }
       });
       requestAnimationFrame(dibujar);
     }
