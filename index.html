@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agencia de Meta Ads y Google Ads en Argentina | Crescia Ads</title>
+<meta name="description" content="Planificamos y gestionamos campañas en Meta Ads y Google Ads para empresas B2B y B2C. Desde Rafaela, para todo el país. Escribinos.">
+
+<!-- PENDIENTE: cuando haya dominio, reemplazar TU-DOMINIO y sacar esta línea y la de cierre del comentario.
+<link rel="canonical" href="https://TU-DOMINIO/">
+<meta property="og:url" content="https://TU-DOMINIO/">
+<meta property="og:image" content="https://TU-DOMINIO/assets/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+-->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Crescia Ads">
+<meta property="og:title" content="Agencia de Meta Ads y Google Ads en Argentina | Crescia Ads">
+<meta property="og:description" content="Planificamos y gestionamos campañas en Meta Ads y Google Ads para empresas B2B y B2C. Desde Rafaela, para todo el país. Escribinos.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFF0EA">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/urbanist.woff2" as="font" type="font/woff2" crossorigin>
+
+<script>
+/* ============================================================
+   DATOS PENDIENTES: completar entre las comillas y guardar.
+   Mientras estén vacíos, la página muestra el dato entre
+   corchetes y no carga ninguna medición.
+   ============================================================ */
+window.CRESCIA = {
+  whatsapp:  '',  // Solo números, con 549 + área sin 0 + número sin 15. Formato: 549AAANNNNNNN
+  mail:      '',  // Casilla de contacto
+  instagram: '',  // Usuario, sin @
+
+  metaPixel:     '',  // ID del píxel de Meta (solo números)
+  googleTag:     '',  // Etiqueta de Google: G-XXXXXXX (Analytics) o AW-XXXXXXX (Google Ads)
+  adsConversion: ''   // Opcional, conversión "clic a WhatsApp" de Google Ads: AW-XXXXXXX/ETIQUETA
+};
+</script>
+
+<script>
+/* Medición: se activa sola cuando se cargan los ID de arriba. */
+(function (c) {
+  if (c.metaPixel) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', c.metaPixel);
+    fbq('track', 'PageView');
+  }
+  var ads = c.adsConversion.split('/')[0], id = c.googleTag || ads;
+  if (id) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', id);
+    if (ads && ads !== id) gtag('config', ads);
+  }
+})(window.CRESCIA);
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Crescia Ads",
+"description":"Planificamos y gestionamos campañas en Meta Ads y Google Ads para empresas B2B y B2C. Desde Rafaela, para todo el país.",
+"address":{"@type":"PostalAddress","addressLocality":"Rafaela","addressRegion":"Santa Fe","addressCountry":"AR"},
+"areaServed":{"@type":"Country","name":"Argentina"},
+"founder":{"@type":"Person","name":"Yanina Abrard"}}
+</script>
+
+<style>
+@font-face{font-family:Urbanist;src:url(assets/urbanist.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--tinta:#2A2730;--coral:#F0653F;--claro:#FF8A66;--durazno:#FFF0EA;--linea:#2A273026;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font:400 18px/1.55 Urbanist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.oscuro :focus-visible,.agencias :focus-visible{outline-color:#fff}
+
+h1,h2{font-weight:600;letter-spacing:-.03em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(46px,13vw,92px)}
+h2{font-size:clamp(34px,8.4vw,56px)}
+h3{font-size:24px;font-weight:600;letter-spacing:-.015em;line-height:1.2}
+p{text-wrap:pretty}
+
+.banda{padding:72px max(22px,calc((100vw - 1160px)/2))}
+.durazno{background:var(--durazno)}
+.oscuro{background:var(--tinta);color:#fff}
+
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 26px;border-radius:99px;background:var(--coral);color:var(--tinta);font-weight:700;font-size:18px;line-height:1.2;text-decoration:none;transition:background .2s}
+.boton:hover{background:var(--claro)}
+.boton svg{flex:none;width:22px;height:22px;fill:currentColor}
+.boton.linea{background:none;box-shadow:inset 0 0 0 1.5px var(--tinta)}
+.boton.linea:hover{background:#fff}
+.boton.tinta{background:var(--tinta);color:#fff}
+.boton.tinta:hover{background:#fff;color:var(--tinta)}
+
+/* Encabezado */
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:32px;background:var(--durazno)}
+header.banda{padding-block:12px}
+header .logo img{width:156px}
+header .logo{display:block;padding:4px 0;margin-right:auto}
+header nav,header .boton{display:none}
+header nav a{text-decoration:none;font-weight:500;font-size:17px;padding:10px 0}
+header nav a:hover{text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:6px}
+
+/* Portada */
+.portada.banda{display:grid;gap:36px;padding-top:28px;padding-bottom:56px}
+.portada p{margin:20px 0 28px;font-size:20px;line-height:1.45;max-width:32em}
+.acciones{display:grid;gap:12px}
+.retrato{position:relative;width:min(100%,400px);aspect-ratio:1;margin-inline:auto}
+.retrato img{position:absolute;inset:9.5%;width:81%;height:81%;border-radius:50%;object-fit:cover}
+.retrato svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.flecha{animation:llegar 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes llegar{from{transform:translate(12px,12px)}}
+
+/* Números */
+.numeros dl{margin-top:36px}
+.numeros dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:16px;align-items:center;padding:20px 0;border-top:1px solid #ffffff2e}
+.numeros dt{font-size:clamp(38px,11.4vw,46px);font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--claro);white-space:nowrap}
+.numeros dd{line-height:1.35}
+
+/* Servicios */
+.duo{display:grid;gap:16px;margin-top:36px}
+.duo li{padding:30px 26px 34px;border-radius:28px;background:var(--durazno)}
+.duo li+li{background:var(--tinta);color:#fff}
+.duo h3{font-size:34px;font-weight:600;letter-spacing:-.025em;margin-bottom:14px}
+.filas{margin-top:20px}
+.filas li{padding:28px 0;border-bottom:1px solid var(--linea)}
+.filas li:last-child{border:0;padding-bottom:0}
+.filas h3{margin-bottom:10px}
+
+/* Rubros */
+.rubros>div>p{margin-top:20px;max-width:34em}
+.rubros ul{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.rubros li{padding:11px 20px;border-radius:99px;background:#fff;font-weight:500;line-height:1.3}
+
+/* Proceso */
+.pasos{margin-top:40px;counter-reset:p}
+.pasos li{position:relative;counter-increment:p;padding:0 0 32px 68px}
+.pasos li:last-child{padding-bottom:0}
+.pasos li::before{content:counter(p);position:absolute;z-index:1;left:0;top:0;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--durazno);font-weight:700;font-size:20px}
+.pasos li:last-child::before{background:var(--coral)}
+.pasos li:not(:last-child)::after{content:"";position:absolute;left:22px;top:46px;bottom:0;width:2px;background:#F0653F59}
+.pasos h3{padding-top:9px;margin-bottom:8px}
+
+/* Sobre mí */
+.sobre{display:grid;gap:36px}
+.sobre img{width:100%;border-radius:28px;aspect-ratio:4/5;object-fit:cover}
+.sobre p{margin-top:18px;max-width:36em}
+.sobre p:last-child{font-weight:600}
+
+/* Agencias */
+.agencias{background:var(--coral);display:grid;gap:28px}
+.agencias p{font-weight:500;margin-bottom:28px;max-width:34em}
+
+/* Preguntas */
+.lista{margin-top:28px}
+details{border-bottom:1px solid var(--linea)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-weight:600;font-size:20px;line-height:1.3;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:11px;height:11px;margin:0 5px 5px 0;border:solid var(--coral);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(5px) rotate(225deg)}
+details p{padding:0 32px 24px 0;max-width:38em}
+
+/* Contacto y pie */
+.contacto{display:grid;gap:40px;padding-bottom:56px}
+.contacto p{margin:18px 0 28px;font-size:20px;line-height:1.45}
+.datos li{padding:15px 0;border-top:1px solid #ffffff2e;overflow-wrap:anywhere}
+.datos li:last-child{border-bottom:1px solid #ffffff2e}
+.datos a{display:inline-block;text-underline-offset:5px;text-decoration-color:var(--claro)}
+footer.banda{padding-top:0;padding-bottom:112px;display:grid;gap:20px}
+footer img{width:150px}
+footer p{font-size:16px;max-width:34em;color:#ffffffd0}
+
+/* WhatsApp siempre a mano en celular */
+.flotante{position:fixed;z-index:6;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--coral);border:3px solid #fff;box-shadow:0 6px 20px #2a273040}
+.flotante svg{width:30px;height:30px;fill:var(--tinta)}
+
+@media(max-width:359px){.boton{font-size:16px;padding-inline:16px}}
+@media(min-width:600px){
+  .acciones{display:flex;flex-wrap:wrap}
+  .duo{grid-template-columns:1fr 1fr}
+}
+@media(min-width:900px){
+  .banda{padding-block:112px}
+  header.banda{padding-block:14px}
+  header nav{display:flex;gap:28px}
+  header .boton{display:inline-flex;min-height:48px;padding:8px 22px;font-size:17px}
+  header .logo img{width:172px}
+  .flotante{display:none}
+  h1{font-size:clamp(64px,7vw,92px)}
+  .portada.banda{grid-template-columns:1.08fr 1fr;align-items:center;gap:56px;padding-top:40px;padding-bottom:88px}
+  .portada p{font-size:22px;margin:26px 0 34px}
+  .retrato{width:100%;max-width:540px}
+  .numeros dl{display:grid;grid-template-columns:repeat(6,1fr);gap:0 32px;margin-top:52px}
+  .numeros dl div{display:block;grid-column:span 2;padding:26px 0 40px}
+  .numeros dl div:nth-child(-n+2){grid-column:span 3}
+  .numeros dt{font-size:64px;margin-bottom:14px}
+  .numeros dl div:nth-child(-n+2) dt{font-size:112px}
+  .numeros dl div:nth-child(n+3){padding-bottom:0}
+  .duo{gap:24px;margin-top:52px}
+  .duo li{padding:44px 44px 52px}
+  .duo h3{font-size:44px;margin-bottom:20px}
+  .filas{margin-top:28px}
+  .filas li{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:36px 0}
+  .filas h3{font-size:28px;margin:0;padding-left:44px}
+  .filas p{padding:0 44px}
+  .rubros{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .rubros ul{margin:0;gap:12px}
+  .rubros li{font-size:20px;padding:13px 24px}
+  .pasos{display:grid;grid-template-columns:repeat(5,1fr);margin-top:56px}
+  .pasos li,.pasos li:last-child{padding:76px 24px 0 0}
+  .pasos li::before{width:52px;height:52px}
+  .pasos li:not(:last-child)::after{left:52px;right:0;top:25px;bottom:auto;width:auto;height:2px}
+  .pasos h3{padding:0;font-size:22px}
+  .sobre{grid-template-columns:1fr 1.15fr;gap:80px;align-items:center}
+  .agencias{grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding-block:88px}
+  .preguntas{display:grid;grid-template-columns:1fr 1.7fr;gap:64px;align-items:start}
+  .lista{margin-top:-14px}
+  summary{font-size:22px;padding:24px 0}
+  .contacto{grid-template-columns:1.2fr 1fr;gap:80px;align-items:end;padding-bottom:88px}
+  footer.banda{grid-template-columns:1.2fr 1fr;gap:80px;align-items:center;padding-bottom:56px}
+}
+@media(min-width:900px) and (max-width:1120px){header nav{gap:18px}header nav a{font-size:16px}header{gap:20px}.numeros dt{font-size:52px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol></svg>
+
+<header class="banda">
+  <a class="logo" href="#inicio"><img src="assets/logo-color.svg" width="768" height="172" alt="Crescia Ads"></a>
+  <nav aria-label="Secciones">
+    <a href="#servicios">Servicios</a>
+    <a href="#como-trabajamos">Cómo trabajamos</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#preguntas">Preguntas frecuentes</a>
+  </nav>
+  <a class="boton" data-wa="encabezado" href="https://wa.me/?text=Hola%20Yanina%2C%20vi%20la%20web%20de%20Crescia%20Ads%20y%20quiero%20consultarte%20por%20una%20campa%C3%B1a." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+</header>
+
+<main id="inicio">
+
+<section class="banda durazno portada">
+  <div>
+    <h1>Pauta digital que convierte</h1>
+    <p>Crescia Ads planifica y gestiona campañas en Meta Ads y Google Ads para empresas B2B y B2C de todo el país.</p>
+    <div class="acciones">
+      <a class="boton" data-wa="portada" href="https://wa.me/?text=Hola%20Yanina%2C%20vi%20la%20web%20de%20Crescia%20Ads%20y%20quiero%20consultarte%20por%20una%20campa%C3%B1a." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Hablemos por WhatsApp</a>
+      <a class="boton linea" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+  <figure class="retrato">
+    <img src="assets/yanina-portada-740.webp" srcset="assets/yanina-portada-480.webp 480w, assets/yanina-portada-740.webp 740w" sizes="(min-width:900px) 440px, 81vw" width="740" height="740" alt="Yanina Abrard, de Crescia Ads, con una notebook en la mano" fetchpriority="high">
+    <!-- El aro y el cursor del logo enmarcan la foto -->
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M84.4 27.7A41 41 0 1 0 48.5 91" fill="none" stroke="#2A2730" stroke-width="6" stroke-linecap="round"/>
+      <g class="flecha"><path transform="translate(41 40) scale(.62)" d="M44 44L78.5 56.75L62.75 62.75L56.75 78.5Z" fill="#F0653F" stroke="#F0653F" stroke-width="5" stroke-linejoin="round"/></g>
+    </svg>
+  </figure>
+</section>
+
+<section class="banda oscuro numeros">
+  <h2>Nuestro 2026 en números</h2>
+  <dl>
+    <div><dt>35</dt><dd>marcas activas al cierre del año</dd></div>
+    <div><dt>+330</dt><dd>campañas gestionadas en Meta y Google</dd></div>
+    <div><dt>+44.000</dt><dd>leads por WhatsApp e Instagram</dd></div>
+    <div><dt>+4.800</dt><dd>contactos e inscripciones generados</dd></div>
+    <div><dt>+8 años</dt><dd>de experiencia en Meta Ads, y +5 en Google Ads</dd></div>
+  </dl>
+</section>
+
+<section class="banda" id="servicios">
+  <h2>Qué hacemos</h2>
+  <ul class="duo">
+    <li><h3>Meta Ads</h3><p>Planificamos y gestionamos campañas en Facebook e Instagram orientadas a ventas, consultas por WhatsApp o generación de contactos. Definimos la estrategia, la distribución del presupuesto, los públicos y los mensajes de cada anuncio, y optimizamos la inversión según los resultados.</p></li>
+    <li><h3>Google Ads</h3><p>Gestionamos campañas para que tu empresa aparezca cuando un potencial cliente busca lo que ofrecés. Investigamos las palabras clave, definimos la estructura de las campañas y las optimizamos cada semana para lograr los mejores resultados.</p></li>
+  </ul>
+  <ul class="filas">
+    <li><h3>Medición e informes</h3><p>Configuramos el seguimiento de ventas, formularios y clics a WhatsApp. Todos los meses recibís un informe con los resultados y qué significan para tu negocio.</p></li>
+    <li><h3>Auditoría web y de campañas</h3><p>Revisamos tu sitio, tu tienda online o tus cuentas publicitarias para encontrar dónde se pierden las consultas. Te llevás una lista de mejoras ordenadas por prioridad.</p></li>
+    <li><h3>Consultoría</h3><p>Para marcas que ya tienen equipo de marketing y necesitan una mirada especializada en pauta: revisión de estructuras, campañas y creativos, consultas puntuales y próximos pasos.</p></li>
+  </ul>
+</section>
+
+<section class="banda durazno rubros">
+  <div>
+    <h2>Experiencia en industria, comercio y servicios</h2>
+    <p>Una fábrica y una tienda de ropa no se anuncian igual. Trabajamos con empresas que venden a otras empresas y con marcas que venden al público.</p>
+  </div>
+  <ul>
+    <li>Industria y metalúrgica</li>
+    <li>Construcción e inmobiliarias</li>
+    <li>Turismo</li>
+    <li>Moda e indumentaria</li>
+    <li>Hogar y decoración</li>
+    <li>Alimentos y gastronomía</li>
+    <li>Salud</li>
+    <li>Educación</li>
+    <li>Juegos y juguetes</li>
+    <li>Comercios y servicios locales</li>
+  </ul>
+</section>
+
+<section class="banda" id="como-trabajamos">
+  <h2>De la primera charla al informe mensual</h2>
+  <ol class="pasos">
+    <li><h3>Conocemos tu negocio.</h3><p>Hablamos de qué vendés, a quién y qué resultado necesitás.</p></li>
+    <li><h3>Armamos la propuesta.</h3><p>Recibís los objetivos, las campañas recomendadas y la inversión sugerida.</p></li>
+    <li><h3>Preparamos las cuentas.</h3><p>Ordenamos los accesos y la medición antes de invertir.</p></li>
+    <li><h3>Lanzamos y ajustamos.</h3><p>Seguimos las campañas y hacemos cambios según los datos.</p></li>
+    <li><h3>Te mostramos los resultados.</h3><p>Cada mes ves qué funcionó y cómo seguimos.</p></li>
+  </ol>
+</section>
+
+<section class="banda durazno sobre" id="sobre-mi">
+  <img src="assets/yanina-sobre-mi-1000.webp" srcset="assets/yanina-sobre-mi-640.webp 640w, assets/yanina-sobre-mi-1000.webp 1000w" sizes="(min-width:900px) 500px, 92vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Yanina Abrard trabajando con su notebook junto a una ventana">
+  <div>
+    <h2>Hola, soy Yanina Abrard</h2>
+    <p>Estoy detrás de Crescia Ads. Estudié Comunicación Social y desde 2017 trabajo en marketing digital en Rafaela, Santa Fe.</p>
+    <p>Empecé manejando pauta, redes y cuentas de clientes. Después fui analista y líder de marketing en una empresa, así que conozco los dos lados: el de quien hace las campañas y el de quien tiene que mostrar resultados puertas adentro.</p>
+    <p>Hoy trabajo de forma independiente con marcas de todo el país. En 2026 pasé de acompañar a 21 marcas a cerrar el año con 35.</p>
+    <p>Cuando trabajás con Crescia Ads, hablás conmigo. Yo planifico tus campañas, las sigo y te explico los resultados sin vueltas.</p>
+  </div>
+</section>
+
+<section class="banda agencias">
+  <h2>¿Tenés una agencia y necesitás sumar pauta?</h2>
+  <div>
+    <p>También trabajamos con agencias de marketing, diseño y comunicación que quieren ofrecer Meta Ads y Google Ads a sus clientes. Nos ocupamos de la estrategia, la gestión y los informes.</p>
+    <a class="boton tinta" data-wa="agencias" href="https://wa.me/?text=Hola%20Yanina%2C%20vi%20la%20web%20de%20Crescia%20Ads%20y%20quiero%20consultarte%20por%20una%20campa%C3%B1a." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Trabajemos juntos</a>
+  </div>
+</section>
+
+<section class="banda preguntas" id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <div class="lista">
+    <details open><summary>¿Me conviene Meta Ads o Google Ads?</summary><p>Depende de cómo te compran. Google Ads sirve cuando la gente ya busca lo que ofrecés. Meta Ads ayuda a que te descubran y a despertar el interés. Muchas marcas usan los dos.</p></details>
+    <details><summary>¿Cuánto tengo que invertir en anuncios?</summary><p>Lo definimos según tu objetivo, tu rubro y la zona donde vendés. En la propuesta vas a ver un monto sugerido y qué se puede esperar de él.</p></details>
+    <details><summary>¿La inversión en anuncios está incluida en los honorarios?</summary><p>No. La inversión la pagás directamente a Meta o a Google con tu medio de pago. Los honorarios cubren la estrategia y la gestión.</p></details>
+    <details><summary>¿En cuánto tiempo se ven resultados?</summary><p>Las primeras semanas sirven para juntar datos y ajustar. El plazo cambia según el rubro, la inversión y cuánto tarda tu cliente en decidirse.</p></details>
+    <details><summary>¿Garantizan una cantidad de ventas?</summary><p>No. También influyen el precio, la atención y el sitio web. Lo que sí vas a tener es seguimiento e informes claros para decidir con datos.</p></details>
+    <details><summary>¿Trabajan con empresas de otras ciudades?</summary><p>Sí. Estamos en Rafaela y trabajamos a distancia con marcas de toda la Argentina.</p></details>
+  </div>
+</section>
+
+<section class="banda oscuro contacto" id="contacto">
+  <div>
+    <h2>Contanos qué querés lograr</h2>
+    <p>Escribinos y vemos juntos qué campañas tienen sentido para tu negocio.</p>
+    <a class="boton" data-wa="contacto" href="https://wa.me/?text=Hola%20Yanina%2C%20vi%20la%20web%20de%20Crescia%20Ads%20y%20quiero%20consultarte%20por%20una%20campa%C3%B1a." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp</a>
+  </div>
+  <ul class="datos">
+    <li id="dato-whatsapp">[número de WhatsApp]</li>
+    <li id="dato-mail">[mail]</li>
+    <li>Instagram <span id="dato-instagram">[usuario definitivo]</span></li>
+    <li>Rafaela, Santa Fe, Argentina</li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="banda oscuro">
+  <p>Crescia Ads es la agencia de pauta digital de Yanina Abrard, especialista en Meta Ads y Google Ads. Desde Rafaela, para todo el país.</p>
+  <img src="assets/logo-blanco-coral.svg" width="768" height="172" loading="lazy" alt="Crescia Ads">
+</footer>
+
+<a class="flotante" data-wa="flotante" href="https://wa.me/?text=Hola%20Yanina%2C%20vi%20la%20web%20de%20Crescia%20Ads%20y%20quiero%20consultarte%20por%20una%20campa%C3%B1a." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+(function (c) {
+  var mensaje = 'Hola Yanina, vi la web de Crescia Ads y quiero consultarte por una campaña.';
+  var numero = c.whatsapp.replace(/\D/g, '');
+  var url = 'https://wa.me/' + numero + '?text=' + encodeURIComponent(mensaje);
+
+  document.querySelectorAll('[data-wa]').forEach(function (a) {
+    a.href = url;
+    a.addEventListener('click', function () { medir(a.dataset.wa); });
+  });
+
+  /* Clic a WhatsApp: "Contact" en Meta, "clic_whatsapp" en Google.
+     "ubicacion" dice qué botón se tocó: encabezado, portada, agencias, contacto, datos o flotante. */
+  function medir(ubicacion) {
+    if (window.fbq) fbq('track', 'Contact', { ubicacion: ubicacion });
+    if (window.gtag) {
+      gtag('event', 'clic_whatsapp', { ubicacion: ubicacion });
+      if (c.adsConversion) gtag('event', 'conversion', { send_to: c.adsConversion });
+    }
+  }
+
+  function enlazar(id, texto, href) {
+    var a = document.createElement('a');
+    a.textContent = texto;
+    a.href = href;
+    document.getElementById(id).replaceChildren(a);
+    return a;
+  }
+  if (numero) {
+    var a = enlazar('dato-whatsapp', '+' + numero, url);
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.addEventListener('click', function () { medir('datos'); });
+  }
+  if (c.mail) enlazar('dato-mail', c.mail, 'mailto:' + c.mail);
+  var ig = c.instagram.replace(/^@/, '');
+  if (ig) enlazar('dato-instagram', '@' + ig, 'https://www.instagram.com/' + ig + '/');
+})(window.CRESCIA);
+</script>
+</body>
+</html>
